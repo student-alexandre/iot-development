@@ -1,0 +1,6 @@
+python-dotenv
+pandas
+SQLAlchemy
+psycopg2-binary
+streamlit
+plotly
